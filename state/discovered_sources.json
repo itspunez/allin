@@ -1,371 +1,115 @@
 {
-  "gh-30311f5bdc519e78": {
-    "id": "gh-30311f5bdc519e78",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/all.txt",
+  "gh-2a3278ec58b6292e": {
+    "id": "gh-2a3278ec58b6292e",
+    "name": "GitHub: Leechuihui/FreeHarbor",
+    "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
     "enabled": true,
-    "weight": 56,
+    "weight": 59,
     "format": "auto",
     "tags": [
       "discovered",
       "github"
     ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
+    "repo": "Leechuihui/FreeHarbor",
+    "stars": 9,
     "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
+    "repo_updated_at": "2026-12-08T05:38:28Z"
   },
-  "gh-4ea7b5e27f88fd4c": {
-    "id": "gh-4ea7b5e27f88fd4c",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless/reality-vision.txt",
+  "gh-b861749f43a59990": {
+    "id": "gh-b861749f43a59990",
+    "name": "GitHub: Leechuihui/FreeHarbor",
+    "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt",
     "enabled": true,
-    "weight": 56,
+    "weight": 59,
     "format": "auto",
     "tags": [
       "discovered",
       "github"
     ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
+    "repo": "Leechuihui/FreeHarbor",
+    "stars": 9,
     "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
+    "repo_updated_at": "2026-12-08T05:38:28Z"
   },
-  "gh-b3fcb3e790b398f1": {
-    "id": "gh-b3fcb3e790b398f1",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless/reality.txt",
+  "gh-932852c715fcfcdc": {
+    "id": "gh-932852c715fcfcdc",
+    "name": "GitHub: Leechuihui/FreeHarbor",
+    "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
     "enabled": true,
-    "weight": 56,
+    "weight": 59,
     "format": "auto",
     "tags": [
       "discovered",
       "github"
     ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
+    "repo": "Leechuihui/FreeHarbor",
+    "stars": 9,
     "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
+    "repo_updated_at": "2026-12-08T05:38:28Z"
   },
-  "gh-e9bc5d26c79a5c63": {
-    "id": "gh-e9bc5d26c79a5c63",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless.txt",
+  "gh-a7092d480aa663f4": {
+    "id": "gh-a7092d480aa663f4",
+    "name": "GitHub: Leechuihui/FreeHarbor",
+    "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt",
     "enabled": true,
-    "weight": 56,
+    "weight": 59,
     "format": "auto",
     "tags": [
       "discovered",
       "github"
     ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
+    "repo": "Leechuihui/FreeHarbor",
+    "stars": 9,
     "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
+    "repo_updated_at": "2026-12-08T05:38:28Z"
   },
-  "gh-d2b2e9b7f306e422": {
-    "id": "gh-d2b2e9b7f306e422",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vmess.txt",
+  "gh-57a44ac7c8d40e5a": {
+    "id": "gh-57a44ac7c8d40e5a",
+    "name": "GitHub: Leechuihui/FreeHarbor",
+    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/latest",
     "enabled": true,
-    "weight": 56,
+    "weight": 59,
     "format": "auto",
     "tags": [
       "discovered",
       "github"
     ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
+    "repo": "Leechuihui/FreeHarbor",
+    "stars": 9,
     "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
+    "repo_updated_at": "2026-12-08T05:38:28Z"
   },
-  "gh-b6b5487de4daada7": {
-    "id": "gh-b6b5487de4daada7",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/trojan.txt",
+  "gh-28469e66f14b2277": {
+    "id": "gh-28469e66f14b2277",
+    "name": "GitHub: Leechuihui/FreeHarbor",
+    "url": "https://github.com/SagerNet/sing-box/releases/latest",
     "enabled": true,
-    "weight": 56,
+    "weight": 59,
     "format": "auto",
     "tags": [
       "discovered",
       "github"
     ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
+    "repo": "Leechuihui/FreeHarbor",
+    "stars": 9,
     "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
+    "repo_updated_at": "2026-12-08T05:38:28Z"
   },
-  "gh-a554564d3535cbc3": {
-    "id": "gh-a554564d3535cbc3",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/ss.txt",
+  "gh-034041345f291dc8": {
+    "id": "gh-034041345f291dc8",
+    "name": "GitHub: AIX-Open/Smart-Routing-Rules",
+    "url": "https://github.com/SagerNet/sing-box",
     "enabled": true,
-    "weight": 56,
+    "weight": 51,
     "format": "auto",
     "tags": [
       "discovered",
       "github"
     ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
+    "repo": "AIX-Open/Smart-Routing-Rules",
+    "stars": 1,
     "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-3d7d8b993fad06b9": {
-    "id": "gh-3d7d8b993fad06b9",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/ssr.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-8e3873ddcea4c847": {
-    "id": "gh-8e3873ddcea4c847",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/hysteria2.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-f261c98e96da9a78": {
-    "id": "gh-f261c98e96da9a78",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-bb45f288b42b4dbd": {
-    "id": "gh-bb45f288b42b4dbd",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/ws.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-e3530d7774a4eb90": {
-    "id": "gh-e3530d7774a4eb90",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/xhttp.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-d9515c32462b8094": {
-    "id": "gh-d9515c32462b8094",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/grpc.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-0509d5aa624a62cc": {
-    "id": "gh-0509d5aa624a62cc",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tls.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-84578940c852a567": {
-    "id": "gh-84578940c852a567",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/reality.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-733108154a943044": {
-    "id": "gh-733108154a943044",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/none.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-88dfd7accc4218bc": {
-    "id": "gh-88dfd7accc4218bc",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tcp.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-e0639cba27343f30": {
-    "id": "gh-e0639cba27343f30",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/httpupgrade.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-044522143297dd78": {
-    "id": "gh-044522143297dd78",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/h2.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-c69b2eafb7c1f15a": {
-    "id": "gh-c69b2eafb7c1f15a",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless/tls/ws.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-3b8eb9578b67d06f": {
-    "id": "gh-3b8eb9578b67d06f",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless/xhttp.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-b274c3a8da74bc63": {
-    "id": "gh-b274c3a8da74bc63",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/trojan/tls.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
-  },
-  "gh-8f4075fbc0bc57d4": {
-    "id": "gh-8f4075fbc0bc57d4",
-    "name": "GitHub: happ-tmn/happ-tmn-subscriptions",
-    "url": "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vmess/tls/ws.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "happ-tmn/happ-tmn-subscriptions",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T16:17:33Z"
+    "repo_updated_at": "2026-12-05T19:07:24Z"
   },
   "gh-7efb6c5e1e0c37af": {
     "id": "gh-7efb6c5e1e0c37af",
@@ -379,9 +123,9 @@
       "github"
     ],
     "repo": "MustafaBaqer/VestraNet-Nodes",
-    "stars": 96,
+    "stars": 98,
     "forks": 5,
-    "repo_updated_at": "2026-12-04T14:12:56Z"
+    "repo_updated_at": "2026-12-08T08:20:05Z"
   },
   "gh-3e4c48318b22ad90": {
     "id": "gh-3e4c48318b22ad90",
@@ -395,9 +139,9 @@
       "github"
     ],
     "repo": "MustafaBaqer/VestraNet-Nodes",
-    "stars": 96,
+    "stars": 98,
     "forks": 5,
-    "repo_updated_at": "2026-12-04T14:12:56Z"
+    "repo_updated_at": "2026-12-08T08:20:05Z"
   },
   "gh-7745e66988260ba6": {
     "id": "gh-7745e66988260ba6",
@@ -411,9 +155,9 @@
       "github"
     ],
     "repo": "MustafaBaqer/VestraNet-Nodes",
-    "stars": 96,
+    "stars": 98,
     "forks": 5,
-    "repo_updated_at": "2026-12-04T14:12:56Z"
+    "repo_updated_at": "2026-12-08T08:20:05Z"
   },
   "gh-f92b7f2a53b663c7": {
     "id": "gh-f92b7f2a53b663c7",
@@ -427,9 +171,9 @@
       "github"
     ],
     "repo": "MustafaBaqer/VestraNet-Nodes",
-    "stars": 96,
+    "stars": 98,
     "forks": 5,
-    "repo_updated_at": "2026-12-04T14:12:56Z"
+    "repo_updated_at": "2026-12-08T08:20:05Z"
   },
   "gh-0f66c3a04247d55d": {
     "id": "gh-0f66c3a04247d55d",
@@ -443,1273 +187,9 @@
       "github"
     ],
     "repo": "MustafaBaqer/VestraNet-Nodes",
-    "stars": 96,
+    "stars": 98,
     "forks": 5,
-    "repo_updated_at": "2026-12-04T14:12:56Z"
-  },
-  "gh-d8eb64ef937c5550": {
-    "id": "gh-d8eb64ef937c5550",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/banner-en.png?v=9737cf0456",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-dd125418ad6c9aa4": {
-    "id": "gh-dd125418ad6c9aa4",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/hero.png",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-1b75ee61d11906c6": {
-    "id": "gh-1b75ee61d11906c6",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/clash.yaml`",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-bd9b808171b9c5c2": {
-    "id": "gh-bd9b808171b9c5c2",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/singbox.json`",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-9f37c8cbace902c4": {
-    "id": "gh-9f37c8cbace902c4",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt`",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-7b9f16dc79fefbba": {
-    "id": "gh-7b9f16dc79fefbba",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/tree/main/output](https://github.com/Au1rxx/free-vpn-subscriptions/tree/main/output",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-28b1c8536e2902a4": {
-    "id": "gh-28b1c8536e2902a4",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/app-home.png?v=a5c125eabe",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-26fc773a32dc9ae7": {
-    "id": "gh-26fc773a32dc9ae7",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-iphone.png?v=d6585cce52",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-3fb2dcaa6faaa5e6": {
-    "id": "gh-3fb2dcaa6faaa5e6",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-android.png?v=7841505314",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-d3202ddd68185c0b": {
-    "id": "gh-d3202ddd68185c0b",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-windows.png?v=e0ed019006",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-8a702a5d02d33a41": {
-    "id": "gh-8a702a5d02d33a41",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-mac.png?v=ce6bd31e9d",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-b88a08c37b454d3a": {
-    "id": "gh-b88a08c37b454d3a",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-US.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-8f81db91b71fcb80": {
-    "id": "gh-8f81db91b71fcb80",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-US.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-a333c68c25453584": {
-    "id": "gh-a333c68c25453584",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-US.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-91804006f6d0d7c6": {
-    "id": "gh-91804006f6d0d7c6",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-JP.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-2014aae533ab3f2c": {
-    "id": "gh-2014aae533ab3f2c",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-JP.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-5430f3db74edd983": {
-    "id": "gh-5430f3db74edd983",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-JP.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-32cad53236eff5fb": {
-    "id": "gh-32cad53236eff5fb",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-SG.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-588669ba741f2cb2": {
-    "id": "gh-588669ba741f2cb2",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-SG.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-2ee142a4ab07099e": {
-    "id": "gh-2ee142a4ab07099e",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SG.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-4c8e761f0765b6e8": {
-    "id": "gh-4c8e761f0765b6e8",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-HK.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-cfb4729277ff1c15": {
-    "id": "gh-cfb4729277ff1c15",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-HK.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-ba25ef22c658c4f6": {
-    "id": "gh-ba25ef22c658c4f6",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-HK.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-5fa74713871b571f": {
-    "id": "gh-5fa74713871b571f",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-CA.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-86290744d6dabb5c": {
-    "id": "gh-86290744d6dabb5c",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-CA.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-8c83aea133ab6459": {
-    "id": "gh-8c83aea133ab6459",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-CA.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-37077192469e260e": {
-    "id": "gh-37077192469e260e",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-KR.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-cec47737a359cf86": {
-    "id": "gh-cec47737a359cf86",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-KR.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-6b41a23d5cc6f805": {
-    "id": "gh-6b41a23d5cc6f805",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-KR.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-a8b47aeec5430271": {
-    "id": "gh-a8b47aeec5430271",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-NL.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-f09b0c3c54e8e10c": {
-    "id": "gh-f09b0c3c54e8e10c",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-NL.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-c734466489e1a874": {
-    "id": "gh-c734466489e1a874",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-NL.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-3b3d9ba12cfa4c82": {
-    "id": "gh-3b3d9ba12cfa4c82",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-TW.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-1fa232a60060862d": {
-    "id": "gh-1fa232a60060862d",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-TW.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-e59ceb891e6441a9": {
-    "id": "gh-e59ceb891e6441a9",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-7e73aefe3e67971c": {
-    "id": "gh-7e73aefe3e67971c",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-IN.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-33dae840f4196620": {
-    "id": "gh-33dae840f4196620",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-IN.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-4a7eefd91651b11d": {
-    "id": "gh-4a7eefd91651b11d",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-IN.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-145d6bdc88e423d1": {
-    "id": "gh-145d6bdc88e423d1",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-FR.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-b7fd61d61755502e": {
-    "id": "gh-b7fd61d61755502e",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-FR.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-4b20ad12e9dd21f8": {
-    "id": "gh-4b20ad12e9dd21f8",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-FR.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-93717f9e70f8ba83": {
-    "id": "gh-93717f9e70f8ba83",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-CH.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-a9cd7e7cae22271d": {
-    "id": "gh-a9cd7e7cae22271d",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-CH.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-3e482898aa59a077": {
-    "id": "gh-3e482898aa59a077",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-CH.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-8969dbe53a759959": {
-    "id": "gh-8969dbe53a759959",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-DE.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-0a25fd99812e6b0f": {
-    "id": "gh-0a25fd99812e6b0f",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-DE.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-39c3f478157d017d": {
-    "id": "gh-39c3f478157d017d",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-DE.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-d167a982d2f23098": {
-    "id": "gh-d167a982d2f23098",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-AU.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-4be2252f4a19de35": {
-    "id": "gh-4be2252f4a19de35",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-AU.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-50de4be6a8442323": {
-    "id": "gh-50de4be6a8442323",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-AU.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-f166aefd5044971c": {
-    "id": "gh-f166aefd5044971c",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-TH.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-69c1854347e2aaeb": {
-    "id": "gh-69c1854347e2aaeb",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-TH.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-4b559ddfe4d07f26": {
-    "id": "gh-4b559ddfe4d07f26",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TH.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-aeec894f8035876d": {
-    "id": "gh-aeec894f8035876d",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-PL.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-8061a0958da1bb9b": {
-    "id": "gh-8061a0958da1bb9b",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-PL.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-7acac9d65f9f3191": {
-    "id": "gh-7acac9d65f9f3191",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-PL.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-c37e91d705f0ecb3": {
-    "id": "gh-c37e91d705f0ecb3",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-SE.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-4f2a75d237b853e3": {
-    "id": "gh-4f2a75d237b853e3",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-SE.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-a34e4337f99cef3d": {
-    "id": "gh-a34e4337f99cef3d",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SE.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-4d09cc6089363c42": {
-    "id": "gh-4d09cc6089363c42",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-GB.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-ab53345145ffa6a4": {
-    "id": "gh-ab53345145ffa6a4",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-GB.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-fe6e3e48217d3f89": {
-    "id": "gh-fe6e3e48217d3f89",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-GB.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-27a1ec08e1d6f1ef": {
-    "id": "gh-27a1ec08e1d6f1ef",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-MY.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-feb8e0a0df176c32": {
-    "id": "gh-feb8e0a0df176c32",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-MY.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-854791ed46c95d97": {
-    "id": "gh-854791ed46c95d97",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-MY.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-d50b7ce0c6d37a6e": {
-    "id": "gh-d50b7ce0c6d37a6e",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-ES.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-e9dbae73c10214fe": {
-    "id": "gh-e9dbae73c10214fe",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-ES.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-3b9e83bdb95936f0": {
-    "id": "gh-3b9e83bdb95936f0",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-ES.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-8f556772b24914cb": {
-    "id": "gh-8f556772b24914cb",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-AE.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-ededaa2c12975cf0": {
-    "id": "gh-ededaa2c12975cf0",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-AE.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-f597a0591faffffc": {
-    "id": "gh-f597a0591faffffc",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-AE.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-a56b122069d350fd": {
-    "id": "gh-a56b122069d350fd",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-FI.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-ac37ed2071406fc2": {
-    "id": "gh-ac37ed2071406fc2",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-FI.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-88cf35592982f356": {
-    "id": "gh-88cf35592982f356",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-FI.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-50239fae718b89b3": {
-    "id": "gh-50239fae718b89b3",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-IT.yaml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-03a6cb12e21a7ef1": {
-    "id": "gh-03a6cb12e21a7ef1",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-IT.json",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-32597582ad44bb4f": {
-    "id": "gh-32597582ad44bb4f",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-IT.txt",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-de53383c20cd5b8b": {
-    "id": "gh-de53383c20cd5b8b",
-    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
-    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/star-history.svg)](https://github.com/Au1rxx/free-vpn-subscriptions/stargazers",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Au1rxx/free-vpn-subscriptions",
-    "stars": 1219,
-    "forks": 102,
-    "repo_updated_at": "2026-12-07T13:39:04Z"
-  },
-  "gh-7bc0d425fd312207": {
-    "id": "gh-7bc0d425fd312207",
-    "name": "GitHub: flyingiq/airport-recommended-2026",
-    "url": "https://github.com/flyingiq/clash-verge-guide-2026",
-    "enabled": true,
-    "weight": 50,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "flyingiq/airport-recommended-2026",
-    "stars": 0,
-    "forks": 0,
-    "repo_updated_at": "2026-11-12T06:04:16Z"
+    "repo_updated_at": "2026-12-08T08:20:05Z"
   },
   "gh-7e7f6df83a35e127": {
     "id": "gh-7e7f6df83a35e127",
@@ -1854,646 +334,6 @@
     "stars": 8,
     "forks": 0,
     "repo_updated_at": "2026-12-07T11:18:52Z"
-  },
-  "gh-16e52d12a5af22ac": {
-    "id": "gh-16e52d12a5af22ac",
-    "name": "GitHub: rekt0ro/ProxyRift",
-    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light.txt",
-    "enabled": true,
-    "weight": 58,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "rekt0ro/ProxyRift",
-    "stars": 8,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T19:57:12Z"
-  },
-  "gh-956bd2f3393010c7": {
-    "id": "gh-956bd2f3393010c7",
-    "name": "GitHub: rekt0ro/ProxyRift",
-    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-base64.txt",
-    "enabled": true,
-    "weight": 58,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "rekt0ro/ProxyRift",
-    "stars": 8,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T19:57:12Z"
-  },
-  "gh-6cc1b428cdc33af2": {
-    "id": "gh-6cc1b428cdc33af2",
-    "name": "GitHub: rekt0ro/ProxyRift",
-    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-clash.yaml",
-    "enabled": true,
-    "weight": 58,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "rekt0ro/ProxyRift",
-    "stars": 8,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T19:57:12Z"
-  },
-  "gh-69bccc6c4ecf9097": {
-    "id": "gh-69bccc6c4ecf9097",
-    "name": "GitHub: rekt0ro/ProxyRift",
-    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-singbox.json",
-    "enabled": true,
-    "weight": 58,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "rekt0ro/ProxyRift",
-    "stars": 8,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T19:57:12Z"
-  },
-  "gh-80e7387fc01231c0": {
-    "id": "gh-80e7387fc01231c0",
-    "name": "GitHub: rekt0ro/ProxyRift",
-    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all.txt",
-    "enabled": true,
-    "weight": 58,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "rekt0ro/ProxyRift",
-    "stars": 8,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T19:57:12Z"
-  },
-  "gh-18e51b1091e07f5a": {
-    "id": "gh-18e51b1091e07f5a",
-    "name": "GitHub: rekt0ro/ProxyRift",
-    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-base64.txt",
-    "enabled": true,
-    "weight": 58,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "rekt0ro/ProxyRift",
-    "stars": 8,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T19:57:12Z"
-  },
-  "gh-6e6de7745524b538": {
-    "id": "gh-6e6de7745524b538",
-    "name": "GitHub: rekt0ro/ProxyRift",
-    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-clash.yaml",
-    "enabled": true,
-    "weight": 58,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "rekt0ro/ProxyRift",
-    "stars": 8,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T19:57:12Z"
-  },
-  "gh-429a8071baa47cb5": {
-    "id": "gh-429a8071baa47cb5",
-    "name": "GitHub: rekt0ro/ProxyRift",
-    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-singbox.json",
-    "enabled": true,
-    "weight": 58,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "rekt0ro/ProxyRift",
-    "stars": 8,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T19:57:12Z"
-  },
-  "gh-2a3278ec58b6292e": {
-    "id": "gh-2a3278ec58b6292e",
-    "name": "GitHub: Leechuihui/FreeHarbor",
-    "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Leechuihui/FreeHarbor",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T20:28:59Z"
-  },
-  "gh-b861749f43a59990": {
-    "id": "gh-b861749f43a59990",
-    "name": "GitHub: Leechuihui/FreeHarbor",
-    "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Leechuihui/FreeHarbor",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T20:28:59Z"
-  },
-  "gh-932852c715fcfcdc": {
-    "id": "gh-932852c715fcfcdc",
-    "name": "GitHub: Leechuihui/FreeHarbor",
-    "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Leechuihui/FreeHarbor",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T20:28:59Z"
-  },
-  "gh-a7092d480aa663f4": {
-    "id": "gh-a7092d480aa663f4",
-    "name": "GitHub: Leechuihui/FreeHarbor",
-    "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Leechuihui/FreeHarbor",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T20:28:59Z"
-  },
-  "gh-57a44ac7c8d40e5a": {
-    "id": "gh-57a44ac7c8d40e5a",
-    "name": "GitHub: Leechuihui/FreeHarbor",
-    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/latest",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Leechuihui/FreeHarbor",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T20:28:59Z"
-  },
-  "gh-28469e66f14b2277": {
-    "id": "gh-28469e66f14b2277",
-    "name": "GitHub: Leechuihui/FreeHarbor",
-    "url": "https://github.com/SagerNet/sing-box/releases/latest",
-    "enabled": true,
-    "weight": 56,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Leechuihui/FreeHarbor",
-    "stars": 6,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T20:28:59Z"
-  },
-  "gh-034041345f291dc8": {
-    "id": "gh-034041345f291dc8",
-    "name": "GitHub: ValenokMC/SvoRay",
-    "url": "https://github.com/SagerNet/sing-box",
-    "enabled": true,
-    "weight": 52,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "ValenokMC/SvoRay",
-    "stars": 2,
-    "forks": 0,
-    "repo_updated_at": "2026-12-04T15:31:17Z"
-  },
-  "gh-da914fed0ffe8cd3": {
-    "id": "gh-da914fed0ffe8cd3",
-    "name": "GitHub: grisha-seleznev/free-vless-keys-russia",
-    "url": "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/sub.txt",
-    "enabled": true,
-    "weight": 57,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "grisha-seleznev/free-vless-keys-russia",
-    "stars": 7,
-    "forks": 0,
-    "repo_updated_at": "2026-12-07T07:04:25Z"
-  },
-  "gh-43ddc83b7bd6bbac": {
-    "id": "gh-43ddc83b7bd6bbac",
-    "name": "GitHub: grisha-seleznev/free-vless-keys-russia",
-    "url": "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/sub_base64.txt`",
-    "enabled": true,
-    "weight": 57,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "grisha-seleznev/free-vless-keys-russia",
-    "stars": 7,
-    "forks": 0,
-    "repo_updated_at": "2026-12-07T07:04:25Z"
-  },
-  "gh-1cf9ba7ac32b967e": {
-    "id": "gh-1cf9ba7ac32b967e",
-    "name": "GitHub: grisha-seleznev/free-vless-keys-russia",
-    "url": "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/keys.txt",
-    "enabled": true,
-    "weight": 57,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "grisha-seleznev/free-vless-keys-russia",
-    "stars": 7,
-    "forks": 0,
-    "repo_updated_at": "2026-12-07T07:04:25Z"
-  },
-  "gh-6ea349404c3e30b3": {
-    "id": "gh-6ea349404c3e30b3",
-    "name": "GitHub: Pawdroid/Free-servers",
-    "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Pawdroid/Free-servers",
-    "stars": 20196,
-    "forks": 1252,
-    "repo_updated_at": "2026-12-07T13:12:33Z"
-  },
-  "gh-00bc4e3a60f6a41b": {
-    "id": "gh-00bc4e3a60f6a41b",
-    "name": "GitHub: Pawdroid/Free-servers",
-    "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub.png",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Pawdroid/Free-servers",
-    "stars": 20196,
-    "forks": 1252,
-    "repo_updated_at": "2026-12-07T13:12:33Z"
-  },
-  "gh-688dc2bd310216c1": {
-    "id": "gh-688dc2bd310216c1",
-    "name": "GitHub: Pawdroid/Free-servers",
-    "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub-cloudflare.png",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Pawdroid/Free-servers",
-    "stars": 20196,
-    "forks": 1252,
-    "repo_updated_at": "2026-12-07T13:12:33Z"
-  },
-  "gh-aecda479947461bf": {
-    "id": "gh-aecda479947461bf",
-    "name": "GitHub: bushilian/bushilian",
-    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "bushilian/bushilian",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-11-22T12:05:05Z"
-  },
-  "gh-1b87ab8d0a478587": {
-    "id": "gh-1b87ab8d0a478587",
-    "name": "GitHub: Pawdroid/Free-servers",
-    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#clash-verge-rev",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Pawdroid/Free-servers",
-    "stars": 20196,
-    "forks": 1252,
-    "repo_updated_at": "2026-12-07T13:12:33Z"
-  },
-  "gh-65fa40dd8fbb1f65": {
-    "id": "gh-65fa40dd8fbb1f65",
-    "name": "GitHub: bushilian/bushilian",
-    "url": "https://github.com/mihomo-party-org/clash-party/releases",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "bushilian/bushilian",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-11-22T12:05:05Z"
-  },
-  "gh-474ff22d5f7198d8": {
-    "id": "gh-474ff22d5f7198d8",
-    "name": "GitHub: Pawdroid/Free-servers",
-    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#clash-party",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Pawdroid/Free-servers",
-    "stars": 20196,
-    "forks": 1252,
-    "repo_updated_at": "2026-12-07T13:12:33Z"
-  },
-  "gh-3553d4e4b6101bb4": {
-    "id": "gh-3553d4e4b6101bb4",
-    "name": "GitHub: bushilian/bushilian",
-    "url": "https://github.com/chen08209/FlClash/releases",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "bushilian/bushilian",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-11-22T12:05:05Z"
-  },
-  "gh-c5209981f8c799a9": {
-    "id": "gh-c5209981f8c799a9",
-    "name": "GitHub: Pawdroid/Free-servers",
-    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#flclash",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Pawdroid/Free-servers",
-    "stars": 20196,
-    "forks": 1252,
-    "repo_updated_at": "2026-12-07T13:12:33Z"
-  },
-  "gh-176ff08a19b35231": {
-    "id": "gh-176ff08a19b35231",
-    "name": "GitHub: Pawdroid/Free-servers",
-    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#sing-box",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Pawdroid/Free-servers",
-    "stars": 20196,
-    "forks": 1252,
-    "repo_updated_at": "2026-12-07T13:12:33Z"
-  },
-  "gh-279c43d0f4450282": {
-    "id": "gh-279c43d0f4450282",
-    "name": "GitHub: bushilian/bushilian",
-    "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "bushilian/bushilian",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-11-22T12:05:05Z"
-  },
-  "gh-432ce391d4adc166": {
-    "id": "gh-432ce391d4adc166",
-    "name": "GitHub: Pawdroid/Free-servers",
-    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#clash-meta-android",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Pawdroid/Free-servers",
-    "stars": 20196,
-    "forks": 1252,
-    "repo_updated_at": "2026-12-07T13:12:33Z"
-  },
-  "gh-37aa37570652a4d4": {
-    "id": "gh-37aa37570652a4d4",
-    "name": "GitHub: AIX-Open/Smart-Routing-Rules",
-    "url": "https://github.com/vernesong/OpenClash",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "AIX-Open/Smart-Routing-Rules",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-12-05T19:07:24Z"
-  },
-  "gh-9049b98657e507e8": {
-    "id": "gh-9049b98657e507e8",
-    "name": "GitHub: bushilian/bushilian",
-    "url": "https://github.com/vernesong/OpenClash#快速开始",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "bushilian/bushilian",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-11-22T12:05:05Z"
-  },
-  "gh-d077ba25e47153c3": {
-    "id": "gh-d077ba25e47153c3",
-    "name": "GitHub: Pawdroid/Free-servers",
-    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#openclash",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Pawdroid/Free-servers",
-    "stars": 20196,
-    "forks": 1252,
-    "repo_updated_at": "2026-12-07T13:12:33Z"
-  },
-  "gh-dda51ecfd2fb5a9a": {
-    "id": "gh-dda51ecfd2fb5a9a",
-    "name": "GitHub: Andrejewild/hiddify-singbox-configs-ru",
-    "url": "https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/sub.txt",
-    "enabled": true,
-    "weight": 62,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Andrejewild/hiddify-singbox-configs-ru",
-    "stars": 11,
-    "forks": 1,
-    "repo_updated_at": "2026-12-07T13:02:05Z"
-  },
-  "gh-ea48493247256de4": {
-    "id": "gh-ea48493247256de4",
-    "name": "GitHub: Andrejewild/happ-v2rayng-configs",
-    "url": "https://raw.githubusercontent.com/Andrejewild/happ-v2rayng-configs/main/sub.txt",
-    "enabled": true,
-    "weight": 57,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Andrejewild/happ-v2rayng-configs",
-    "stars": 6,
-    "forks": 1,
-    "repo_updated_at": "2026-12-07T13:01:37Z"
-  },
-  "gh-e1434da9dfd46e7b": {
-    "id": "gh-e1434da9dfd46e7b",
-    "name": "GitHub: bushilian/bushilian",
-    "url": "https://raw.githubusercontent.com/bushilian/bushilian/main/sub",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "bushilian/bushilian",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-11-22T12:05:05Z"
-  },
-  "gh-e931c7fdab49eaee": {
-    "id": "gh-e931c7fdab49eaee",
-    "name": "GitHub: bushilian/bushilian",
-    "url": "https://github.com/KaringX/clashmi/releases/latest",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "bushilian/bushilian",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-11-22T12:05:05Z"
-  },
-  "gh-5fcc210b03c1f79f": {
-    "id": "gh-5fcc210b03c1f79f",
-    "name": "GitHub: VPNLK-online/VPNLK.online",
-    "url": "https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-sub.txt",
-    "enabled": true,
-    "weight": 52,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "VPNLK-online/VPNLK.online",
-    "stars": 2,
-    "forks": 0,
-    "repo_updated_at": "2026-12-04T14:12:38Z"
-  },
-  "gh-520d307fbe5eef79": {
-    "id": "gh-520d307fbe5eef79",
-    "name": "GitHub: AmirVoid12/Free-Configs",
-    "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt`",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "AmirVoid12/Free-Configs",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-12-05T14:59:11Z"
-  },
-  "gh-2e3cde1920cae2f5": {
-    "id": "gh-2e3cde1920cae2f5",
-    "name": "GitHub: AmirVoid12/Free-Configs",
-    "url": "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_plain_base64.txt`",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "AmirVoid12/Free-Configs",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-12-05T14:59:11Z"
   },
   "gh-d34dab24931fc098": {
     "id": "gh-d34dab24931fc098",
@@ -3135,38 +975,6 @@
     "forks": 0,
     "repo_updated_at": "2026-12-07T12:52:24Z"
   },
-  "gh-e8922ed0b4664eda": {
-    "id": "gh-e8922ed0b4664eda",
-    "name": "GitHub: mani-moh/pattn",
-    "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/nl.txt",
-    "enabled": true,
-    "weight": 57,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "mani-moh/pattn",
-    "stars": 7,
-    "forks": 0,
-    "repo_updated_at": "2026-12-07T12:52:24Z"
-  },
-  "gh-aa41f1fd07738b57": {
-    "id": "gh-aa41f1fd07738b57",
-    "name": "GitHub: mani-moh/pattn",
-    "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/nl_base64.txt",
-    "enabled": true,
-    "weight": 57,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "mani-moh/pattn",
-    "stars": 7,
-    "forks": 0,
-    "repo_updated_at": "2026-12-07T12:52:24Z"
-  },
   "gh-d54eef20f9b21c23": {
     "id": "gh-d54eef20f9b21c23",
     "name": "GitHub: mani-moh/pattn",
@@ -3219,6 +1027,38 @@
     "id": "gh-527f35e2593941be",
     "name": "GitHub: mani-moh/pattn",
     "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/ru_base64.txt",
+    "enabled": true,
+    "weight": 57,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "mani-moh/pattn",
+    "stars": 7,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T12:52:24Z"
+  },
+  "gh-e8922ed0b4664eda": {
+    "id": "gh-e8922ed0b4664eda",
+    "name": "GitHub: mani-moh/pattn",
+    "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/nl.txt",
+    "enabled": true,
+    "weight": 57,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "mani-moh/pattn",
+    "stars": 7,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T12:52:24Z"
+  },
+  "gh-aa41f1fd07738b57": {
+    "id": "gh-aa41f1fd07738b57",
+    "name": "GitHub: mani-moh/pattn",
+    "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/nl_base64.txt",
     "enabled": true,
     "weight": 57,
     "format": "auto",
@@ -3327,6 +1167,38 @@
     "forks": 0,
     "repo_updated_at": "2026-12-07T12:52:24Z"
   },
+  "gh-7a6749ef832a1a35": {
+    "id": "gh-7a6749ef832a1a35",
+    "name": "GitHub: mani-moh/pattn",
+    "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/fi.txt",
+    "enabled": true,
+    "weight": 57,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "mani-moh/pattn",
+    "stars": 7,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T12:52:24Z"
+  },
+  "gh-f8fa7e008a395c5c": {
+    "id": "gh-f8fa7e008a395c5c",
+    "name": "GitHub: mani-moh/pattn",
+    "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/fi_base64.txt",
+    "enabled": true,
+    "weight": 57,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "mani-moh/pattn",
+    "stars": 7,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T12:52:24Z"
+  },
   "gh-e1be13e3ffd2e514": {
     "id": "gh-e1be13e3ffd2e514",
     "name": "GitHub: mani-moh/pattn",
@@ -3391,38 +1263,6 @@
     "forks": 0,
     "repo_updated_at": "2026-12-07T12:52:24Z"
   },
-  "gh-3c9b8bed9e01d14d": {
-    "id": "gh-3c9b8bed9e01d14d",
-    "name": "GitHub: mani-moh/pattn",
-    "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/cd.txt",
-    "enabled": true,
-    "weight": 57,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "mani-moh/pattn",
-    "stars": 7,
-    "forks": 0,
-    "repo_updated_at": "2026-12-07T12:52:24Z"
-  },
-  "gh-fc749617c0359d3e": {
-    "id": "gh-fc749617c0359d3e",
-    "name": "GitHub: mani-moh/pattn",
-    "url": "https://raw.githubusercontent.com/mani-moh/pattn/master/subs/countries/cd_base64.txt",
-    "enabled": true,
-    "weight": 57,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "mani-moh/pattn",
-    "stars": 7,
-    "forks": 0,
-    "repo_updated_at": "2026-12-07T12:52:24Z"
-  },
   "gh-1b2ed7c6a1671502": {
     "id": "gh-1b2ed7c6a1671502",
     "name": "GitHub: mani-moh/pattn",
@@ -3471,6 +1311,1606 @@
     "forks": 0,
     "repo_updated_at": "2026-12-07T12:52:24Z"
   },
+  "gh-5fcc210b03c1f79f": {
+    "id": "gh-5fcc210b03c1f79f",
+    "name": "GitHub: VPNLK-online/VPNLK.online",
+    "url": "https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-sub.txt",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "VPNLK-online/VPNLK.online",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-12-04T14:12:38Z"
+  },
+  "gh-da914fed0ffe8cd3": {
+    "id": "gh-da914fed0ffe8cd3",
+    "name": "GitHub: grisha-seleznev/free-vless-keys-russia",
+    "url": "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/sub.txt",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "grisha-seleznev/free-vless-keys-russia",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T17:39:33Z"
+  },
+  "gh-43ddc83b7bd6bbac": {
+    "id": "gh-43ddc83b7bd6bbac",
+    "name": "GitHub: grisha-seleznev/free-vless-keys-russia",
+    "url": "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/sub_base64.txt`",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "grisha-seleznev/free-vless-keys-russia",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T17:39:33Z"
+  },
+  "gh-1cf9ba7ac32b967e": {
+    "id": "gh-1cf9ba7ac32b967e",
+    "name": "GitHub: grisha-seleznev/free-vless-keys-russia",
+    "url": "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/keys.txt",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "grisha-seleznev/free-vless-keys-russia",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T17:39:33Z"
+  },
+  "gh-caf97e5f2db390c4": {
+    "id": "gh-caf97e5f2db390c4",
+    "name": "GitHub: grisha-seleznev/free-vless-keys-russia",
+    "url": "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/client-verified.txt",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "grisha-seleznev/free-vless-keys-russia",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T17:39:33Z"
+  },
+  "gh-d8eb64ef937c5550": {
+    "id": "gh-d8eb64ef937c5550",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/banner-en.png?v=9737cf0456",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-dd125418ad6c9aa4": {
+    "id": "gh-dd125418ad6c9aa4",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/hero.png",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-1b75ee61d11906c6": {
+    "id": "gh-1b75ee61d11906c6",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/clash.yaml`",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-bd9b808171b9c5c2": {
+    "id": "gh-bd9b808171b9c5c2",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/singbox.json`",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-9f37c8cbace902c4": {
+    "id": "gh-9f37c8cbace902c4",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt`",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-7b9f16dc79fefbba": {
+    "id": "gh-7b9f16dc79fefbba",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/tree/main/output](https://github.com/Au1rxx/free-vpn-subscriptions/tree/main/output",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-28b1c8536e2902a4": {
+    "id": "gh-28b1c8536e2902a4",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/app-home.png?v=a5c125eabe",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-26fc773a32dc9ae7": {
+    "id": "gh-26fc773a32dc9ae7",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-iphone.png?v=d6585cce52",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-3fb2dcaa6faaa5e6": {
+    "id": "gh-3fb2dcaa6faaa5e6",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-android.png?v=7841505314",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-d3202ddd68185c0b": {
+    "id": "gh-d3202ddd68185c0b",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-windows.png?v=e0ed019006",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-8a702a5d02d33a41": {
+    "id": "gh-8a702a5d02d33a41",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/pekpik/btn-mac.png?v=ce6bd31e9d",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-b88a08c37b454d3a": {
+    "id": "gh-b88a08c37b454d3a",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-US.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-8f81db91b71fcb80": {
+    "id": "gh-8f81db91b71fcb80",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-US.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-a333c68c25453584": {
+    "id": "gh-a333c68c25453584",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-US.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-91804006f6d0d7c6": {
+    "id": "gh-91804006f6d0d7c6",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-JP.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-2014aae533ab3f2c": {
+    "id": "gh-2014aae533ab3f2c",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-JP.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-5430f3db74edd983": {
+    "id": "gh-5430f3db74edd983",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-JP.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-32cad53236eff5fb": {
+    "id": "gh-32cad53236eff5fb",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-SG.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-588669ba741f2cb2": {
+    "id": "gh-588669ba741f2cb2",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-SG.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-2ee142a4ab07099e": {
+    "id": "gh-2ee142a4ab07099e",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SG.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-4c8e761f0765b6e8": {
+    "id": "gh-4c8e761f0765b6e8",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-HK.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-cfb4729277ff1c15": {
+    "id": "gh-cfb4729277ff1c15",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-HK.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-ba25ef22c658c4f6": {
+    "id": "gh-ba25ef22c658c4f6",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-HK.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-5fa74713871b571f": {
+    "id": "gh-5fa74713871b571f",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-CA.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-86290744d6dabb5c": {
+    "id": "gh-86290744d6dabb5c",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-CA.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-8c83aea133ab6459": {
+    "id": "gh-8c83aea133ab6459",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-CA.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-37077192469e260e": {
+    "id": "gh-37077192469e260e",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-KR.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-cec47737a359cf86": {
+    "id": "gh-cec47737a359cf86",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-KR.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-6b41a23d5cc6f805": {
+    "id": "gh-6b41a23d5cc6f805",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-KR.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-7e73aefe3e67971c": {
+    "id": "gh-7e73aefe3e67971c",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-IN.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-33dae840f4196620": {
+    "id": "gh-33dae840f4196620",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-IN.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-4a7eefd91651b11d": {
+    "id": "gh-4a7eefd91651b11d",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-IN.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-3b3d9ba12cfa4c82": {
+    "id": "gh-3b3d9ba12cfa4c82",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-TW.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-1fa232a60060862d": {
+    "id": "gh-1fa232a60060862d",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-TW.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-e59ceb891e6441a9": {
+    "id": "gh-e59ceb891e6441a9",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TW.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-93717f9e70f8ba83": {
+    "id": "gh-93717f9e70f8ba83",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-CH.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-a9cd7e7cae22271d": {
+    "id": "gh-a9cd7e7cae22271d",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-CH.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-3e482898aa59a077": {
+    "id": "gh-3e482898aa59a077",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-CH.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-145d6bdc88e423d1": {
+    "id": "gh-145d6bdc88e423d1",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-FR.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-b7fd61d61755502e": {
+    "id": "gh-b7fd61d61755502e",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-FR.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-4b20ad12e9dd21f8": {
+    "id": "gh-4b20ad12e9dd21f8",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-FR.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-a8b47aeec5430271": {
+    "id": "gh-a8b47aeec5430271",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-NL.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-f09b0c3c54e8e10c": {
+    "id": "gh-f09b0c3c54e8e10c",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-NL.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-c734466489e1a874": {
+    "id": "gh-c734466489e1a874",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-NL.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-8969dbe53a759959": {
+    "id": "gh-8969dbe53a759959",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-DE.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-0a25fd99812e6b0f": {
+    "id": "gh-0a25fd99812e6b0f",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-DE.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-39c3f478157d017d": {
+    "id": "gh-39c3f478157d017d",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-DE.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-c37e91d705f0ecb3": {
+    "id": "gh-c37e91d705f0ecb3",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-SE.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-4f2a75d237b853e3": {
+    "id": "gh-4f2a75d237b853e3",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-SE.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-a34e4337f99cef3d": {
+    "id": "gh-a34e4337f99cef3d",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-SE.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-d167a982d2f23098": {
+    "id": "gh-d167a982d2f23098",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-AU.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-4be2252f4a19de35": {
+    "id": "gh-4be2252f4a19de35",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-AU.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-50de4be6a8442323": {
+    "id": "gh-50de4be6a8442323",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-AU.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-4d09cc6089363c42": {
+    "id": "gh-4d09cc6089363c42",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-GB.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-ab53345145ffa6a4": {
+    "id": "gh-ab53345145ffa6a4",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-GB.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-fe6e3e48217d3f89": {
+    "id": "gh-fe6e3e48217d3f89",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-GB.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-d50b7ce0c6d37a6e": {
+    "id": "gh-d50b7ce0c6d37a6e",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-ES.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-e9dbae73c10214fe": {
+    "id": "gh-e9dbae73c10214fe",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-ES.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-3b9e83bdb95936f0": {
+    "id": "gh-3b9e83bdb95936f0",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-ES.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-f166aefd5044971c": {
+    "id": "gh-f166aefd5044971c",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-TH.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-69c1854347e2aaeb": {
+    "id": "gh-69c1854347e2aaeb",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-TH.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-4b559ddfe4d07f26": {
+    "id": "gh-4b559ddfe4d07f26",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-TH.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-8f556772b24914cb": {
+    "id": "gh-8f556772b24914cb",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-AE.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-ededaa2c12975cf0": {
+    "id": "gh-ededaa2c12975cf0",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-AE.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-f597a0591faffffc": {
+    "id": "gh-f597a0591faffffc",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-AE.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-50239fae718b89b3": {
+    "id": "gh-50239fae718b89b3",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-IT.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-03a6cb12e21a7ef1": {
+    "id": "gh-03a6cb12e21a7ef1",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-IT.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-32597582ad44bb4f": {
+    "id": "gh-32597582ad44bb4f",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-IT.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-ca5dc298814ecb8c": {
+    "id": "gh-ca5dc298814ecb8c",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-HR.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-39a173a9496cbb6a": {
+    "id": "gh-39a173a9496cbb6a",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-HR.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-64e933c8058e7ae4": {
+    "id": "gh-64e933c8058e7ae4",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-HR.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-aeec894f8035876d": {
+    "id": "gh-aeec894f8035876d",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-PL.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-8061a0958da1bb9b": {
+    "id": "gh-8061a0958da1bb9b",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-PL.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-7acac9d65f9f3191": {
+    "id": "gh-7acac9d65f9f3191",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-PL.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-7fab88e142e10da3": {
+    "id": "gh-7fab88e142e10da3",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/clash-RS.yaml",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-9588c77bc03cceab": {
+    "id": "gh-9588c77bc03cceab",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/singbox-RS.json",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-10478e26ac37bd46": {
+    "id": "gh-10478e26ac37bd46",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/by-country/v2ray-base64-RS.txt",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-de53383c20cd5b8b": {
+    "id": "gh-de53383c20cd5b8b",
+    "name": "GitHub: Au1rxx/free-vpn-subscriptions",
+    "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/star-history.svg)](https://github.com/Au1rxx/free-vpn-subscriptions/stargazers",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Au1rxx/free-vpn-subscriptions",
+    "stars": 1226,
+    "forks": 102,
+    "repo_updated_at": "2026-12-08T14:13:59Z"
+  },
+  "gh-dda51ecfd2fb5a9a": {
+    "id": "gh-dda51ecfd2fb5a9a",
+    "name": "GitHub: Andrejewild/hiddify-singbox-configs-ru",
+    "url": "https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/sub.txt",
+    "enabled": true,
+    "weight": 62,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Andrejewild/hiddify-singbox-configs-ru",
+    "stars": 11,
+    "forks": 1,
+    "repo_updated_at": "2026-12-08T14:14:58Z"
+  },
+  "gh-ea48493247256de4": {
+    "id": "gh-ea48493247256de4",
+    "name": "GitHub: Andrejewild/happ-v2rayng-configs",
+    "url": "https://raw.githubusercontent.com/Andrejewild/happ-v2rayng-configs/main/sub.txt",
+    "enabled": true,
+    "weight": 57,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Andrejewild/happ-v2rayng-configs",
+    "stars": 6,
+    "forks": 1,
+    "repo_updated_at": "2026-12-08T14:14:31Z"
+  },
+  "gh-6ea349404c3e30b3": {
+    "id": "gh-6ea349404c3e30b3",
+    "name": "GitHub: Pawdroid/Free-servers",
+    "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Pawdroid/Free-servers",
+    "stars": 20216,
+    "forks": 1252,
+    "repo_updated_at": "2026-12-08T14:06:36Z"
+  },
+  "gh-00bc4e3a60f6a41b": {
+    "id": "gh-00bc4e3a60f6a41b",
+    "name": "GitHub: Pawdroid/Free-servers",
+    "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub.png",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Pawdroid/Free-servers",
+    "stars": 20216,
+    "forks": 1252,
+    "repo_updated_at": "2026-12-08T14:06:36Z"
+  },
+  "gh-688dc2bd310216c1": {
+    "id": "gh-688dc2bd310216c1",
+    "name": "GitHub: Pawdroid/Free-servers",
+    "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub-cloudflare.png",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Pawdroid/Free-servers",
+    "stars": 20216,
+    "forks": 1252,
+    "repo_updated_at": "2026-12-08T14:06:36Z"
+  },
+  "gh-aecda479947461bf": {
+    "id": "gh-aecda479947461bf",
+    "name": "GitHub: bushilian/bushilian",
+    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "bushilian/bushilian",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T16:08:50Z"
+  },
+  "gh-1b87ab8d0a478587": {
+    "id": "gh-1b87ab8d0a478587",
+    "name": "GitHub: Pawdroid/Free-servers",
+    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#clash-verge-rev",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Pawdroid/Free-servers",
+    "stars": 20216,
+    "forks": 1252,
+    "repo_updated_at": "2026-12-08T14:06:36Z"
+  },
+  "gh-65fa40dd8fbb1f65": {
+    "id": "gh-65fa40dd8fbb1f65",
+    "name": "GitHub: bushilian/bushilian",
+    "url": "https://github.com/mihomo-party-org/clash-party/releases",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "bushilian/bushilian",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T16:08:50Z"
+  },
+  "gh-474ff22d5f7198d8": {
+    "id": "gh-474ff22d5f7198d8",
+    "name": "GitHub: Pawdroid/Free-servers",
+    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#clash-party",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Pawdroid/Free-servers",
+    "stars": 20216,
+    "forks": 1252,
+    "repo_updated_at": "2026-12-08T14:06:36Z"
+  },
+  "gh-3553d4e4b6101bb4": {
+    "id": "gh-3553d4e4b6101bb4",
+    "name": "GitHub: bushilian/bushilian",
+    "url": "https://github.com/chen08209/FlClash/releases",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "bushilian/bushilian",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T16:08:50Z"
+  },
+  "gh-c5209981f8c799a9": {
+    "id": "gh-c5209981f8c799a9",
+    "name": "GitHub: Pawdroid/Free-servers",
+    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#flclash",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Pawdroid/Free-servers",
+    "stars": 20216,
+    "forks": 1252,
+    "repo_updated_at": "2026-12-08T14:06:36Z"
+  },
+  "gh-176ff08a19b35231": {
+    "id": "gh-176ff08a19b35231",
+    "name": "GitHub: Pawdroid/Free-servers",
+    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#sing-box",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Pawdroid/Free-servers",
+    "stars": 20216,
+    "forks": 1252,
+    "repo_updated_at": "2026-12-08T14:06:36Z"
+  },
+  "gh-279c43d0f4450282": {
+    "id": "gh-279c43d0f4450282",
+    "name": "GitHub: bushilian/bushilian",
+    "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "bushilian/bushilian",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T16:08:50Z"
+  },
+  "gh-432ce391d4adc166": {
+    "id": "gh-432ce391d4adc166",
+    "name": "GitHub: Pawdroid/Free-servers",
+    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#clash-meta-android",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Pawdroid/Free-servers",
+    "stars": 20216,
+    "forks": 1252,
+    "repo_updated_at": "2026-12-08T14:06:36Z"
+  },
+  "gh-37aa37570652a4d4": {
+    "id": "gh-37aa37570652a4d4",
+    "name": "GitHub: AIX-Open/Smart-Routing-Rules",
+    "url": "https://github.com/vernesong/OpenClash",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "AIX-Open/Smart-Routing-Rules",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-12-05T19:07:24Z"
+  },
+  "gh-9049b98657e507e8": {
+    "id": "gh-9049b98657e507e8",
+    "name": "GitHub: bushilian/bushilian",
+    "url": "https://github.com/vernesong/OpenClash#快速开始",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "bushilian/bushilian",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T16:08:50Z"
+  },
+  "gh-d077ba25e47153c3": {
+    "id": "gh-d077ba25e47153c3",
+    "name": "GitHub: Pawdroid/Free-servers",
+    "url": "https://github.com/Pawdroid/Free-servers/blob/main/docs/client-tutorials/zh.md#openclash",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Pawdroid/Free-servers",
+    "stars": 20216,
+    "forks": 1252,
+    "repo_updated_at": "2026-12-08T14:06:36Z"
+  },
   "gh-4b28049e5ded2abe": {
     "id": "gh-4b28049e5ded2abe",
     "name": "GitHub: 0xRadikal/Free-v2ray-Configs",
@@ -3483,9 +2923,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-b18235618bd17eb5": {
     "id": "gh-b18235618bd17eb5",
@@ -3499,9 +2939,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-6ccf27e9d704ad6a": {
     "id": "gh-6ccf27e9d704ad6a",
@@ -3515,9 +2955,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-f34cf74a64a549a6": {
     "id": "gh-f34cf74a64a549a6",
@@ -3531,9 +2971,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-eec71a188bea2f7b": {
     "id": "gh-eec71a188bea2f7b",
@@ -3547,9 +2987,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-cb60a8c489a47b68": {
     "id": "gh-cb60a8c489a47b68",
@@ -3563,9 +3003,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-0e194bf964206893": {
     "id": "gh-0e194bf964206893",
@@ -3579,9 +3019,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-3df6a1b812f9e8ee": {
     "id": "gh-3df6a1b812f9e8ee",
@@ -3595,9 +3035,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-49759d047e92bb41": {
     "id": "gh-49759d047e92bb41",
@@ -3611,9 +3051,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-21f2b92b7c28d128": {
     "id": "gh-21f2b92b7c28d128",
@@ -3627,9 +3067,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-338af1b1b2c10d07": {
     "id": "gh-338af1b1b2c10d07",
@@ -3643,9 +3083,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-c4fc9d3ab3b73fab": {
     "id": "gh-c4fc9d3ab3b73fab",
@@ -3659,9 +3099,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-19daa32869280772": {
     "id": "gh-19daa32869280772",
@@ -3675,9 +3115,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-b88742d4185958e4": {
     "id": "gh-b88742d4185958e4",
@@ -3691,9 +3131,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-9926715122a15c83": {
     "id": "gh-9926715122a15c83",
@@ -3707,9 +3147,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-4868059b67026d2b": {
     "id": "gh-4868059b67026d2b",
@@ -3723,9 +3163,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-e16af2f5cf9a7d4c": {
     "id": "gh-e16af2f5cf9a7d4c",
@@ -3739,9 +3179,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-6efe1092e81b7ead": {
     "id": "gh-6efe1092e81b7ead",
@@ -3755,9 +3195,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-c3ac3d2cd0f14f1d": {
     "id": "gh-c3ac3d2cd0f14f1d",
@@ -3771,9 +3211,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-ee50a613df29873f": {
     "id": "gh-ee50a613df29873f",
@@ -3787,9 +3227,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-dbadd7b4a4a54c9b": {
     "id": "gh-dbadd7b4a4a54c9b",
@@ -3803,9 +3243,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-6638dff6453559d2": {
     "id": "gh-6638dff6453559d2",
@@ -3819,9 +3259,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-08fcd698cc3dbe56": {
     "id": "gh-08fcd698cc3dbe56",
@@ -3835,9 +3275,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-ddf6367944609ae1": {
     "id": "gh-ddf6367944609ae1",
@@ -3851,9 +3291,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-753e1fa8e83feff9": {
     "id": "gh-753e1fa8e83feff9",
@@ -3867,9 +3307,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-1e03902ab63cf4e7": {
     "id": "gh-1e03902ab63cf4e7",
@@ -3883,9 +3323,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-ce346c2344c29c91": {
     "id": "gh-ce346c2344c29c91",
@@ -3899,297 +3339,9 @@
       "github"
     ],
     "repo": "0xRadikal/Free-v2ray-Configs",
-    "stars": 978,
+    "stars": 982,
     "forks": 71,
-    "repo_updated_at": "2026-12-07T04:36:54Z"
-  },
-  "gh-aa738aa3363b1bf6": {
-    "id": "gh-aa738aa3363b1bf6",
-    "name": "GitHub: koffecito/Kneta_v0.1",
-    "url": "https://raw.githubusercontent.com/koffecito/KnetaProxy/main/sub/working.txt",
-    "enabled": true,
-    "weight": 50,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "koffecito/Kneta_v0.1",
-    "stars": 0,
-    "forks": 0,
-    "repo_updated_at": "2026-12-05T15:10:11Z"
-  },
-  "gh-35052b5a2b37c7a7": {
-    "id": "gh-35052b5a2b37c7a7",
-    "name": "GitHub: koffecito/Kneta_v0.1",
-    "url": "https://raw.githubusercontent.com/koffecito/KnetaProxy/main/sub/all.txt",
-    "enabled": true,
-    "weight": 50,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "koffecito/Kneta_v0.1",
-    "stars": 0,
-    "forks": 0,
-    "repo_updated_at": "2026-12-05T15:10:11Z"
-  },
-  "gh-865a1d17944caf20": {
-    "id": "gh-865a1d17944caf20",
-    "name": "GitHub: koffecito/Kneta_v0.1",
-    "url": "https://raw.githubusercontent.com/koffecito/KnetaProxy/main/sub/working.txt`",
-    "enabled": true,
-    "weight": 50,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "koffecito/Kneta_v0.1",
-    "stars": 0,
-    "forks": 0,
-    "repo_updated_at": "2026-12-05T15:10:11Z"
-  },
-  "gh-942c03260638fccf": {
-    "id": "gh-942c03260638fccf",
-    "name": "GitHub: koffecito/Kneta_v0.1",
-    "url": "https://raw.githubusercontent.com/koffecito/KnetaProxy/main/sub/all.txt`",
-    "enabled": true,
-    "weight": 50,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "koffecito/Kneta_v0.1",
-    "stars": 0,
-    "forks": 0,
-    "repo_updated_at": "2026-12-05T15:10:11Z"
-  },
-  "gh-29785da4a6ba587b": {
-    "id": "gh-29785da4a6ba587b",
-    "name": "GitHub: svinakraft-maker/FlareFeed",
-    "url": "https://github.com/SagerNet/sing-box/releases",
-    "enabled": true,
-    "weight": 84,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "svinakraft-maker/FlareFeed",
-    "stars": 36,
-    "forks": 4,
-    "repo_updated_at": "2026-12-01T17:49:38Z"
-  },
-  "gh-318b81a84a822eb7": {
-    "id": "gh-318b81a84a822eb7",
-    "name": "GitHub: lerjtl/Testfree",
-    "url": "https://github.com/Fndroid/clash_for_windows_pkg/releases",
-    "enabled": true,
-    "weight": 75,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "lerjtl/Testfree",
-    "stars": 24,
-    "forks": 1,
-    "repo_updated_at": "2026-11-30T12:32:00Z"
-  },
-  "gh-cf4208563fe005b0": {
-    "id": "gh-cf4208563fe005b0",
-    "name": "GitHub: lerjtl/Testfree",
-    "url": "https://github.com/Kr328/ClashForAndroid/releases",
-    "enabled": true,
-    "weight": 75,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "lerjtl/Testfree",
-    "stars": 24,
-    "forks": 1,
-    "repo_updated_at": "2026-11-30T12:32:00Z"
-  },
-  "gh-75158dfda40f1bf0": {
-    "id": "gh-75158dfda40f1bf0",
-    "name": "GitHub: lerjtl/Testfree",
-    "url": "https://github.com/yichengchen/clashX/releases",
-    "enabled": true,
-    "weight": 75,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "lerjtl/Testfree",
-    "stars": 24,
-    "forks": 1,
-    "repo_updated_at": "2026-11-30T12:32:00Z"
-  },
-  "gh-d624ea925b529f60": {
-    "id": "gh-d624ea925b529f60",
-    "name": "GitHub: lerjtl/Testfree",
-    "url": "https://github.com/shadowsocksrr/shadowsocksr-csharp/releases",
-    "enabled": true,
-    "weight": 75,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "lerjtl/Testfree",
-    "stars": 24,
-    "forks": 1,
-    "repo_updated_at": "2026-11-30T12:32:00Z"
-  },
-  "gh-64be22908a492b1f": {
-    "id": "gh-64be22908a492b1f",
-    "name": "GitHub: lerjtl/Testfree",
-    "url": "https://github.com/shadowsocksrr/shadowsocksr-android/releases",
-    "enabled": true,
-    "weight": 75,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "lerjtl/Testfree",
-    "stars": 24,
-    "forks": 1,
-    "repo_updated_at": "2026-11-30T12:32:00Z"
-  },
-  "gh-671476969cf8b421": {
-    "id": "gh-671476969cf8b421",
-    "name": "GitHub: lerjtl/Testfree",
-    "url": "https://github.com/qinyuhang/ShadowsocksX-NG-R/releases",
-    "enabled": true,
-    "weight": 75,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "lerjtl/Testfree",
-    "stars": 24,
-    "forks": 1,
-    "repo_updated_at": "2026-11-30T12:32:00Z"
-  },
-  "gh-4d89d23c129da910": {
-    "id": "gh-4d89d23c129da910",
-    "name": "GitHub: crossxx-labs/free-proxy",
-    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.3.1/Clash.Verge_2.3.1_x64-setup.exe",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "crossxx-labs/free-proxy",
-    "stars": 1893,
-    "forks": 86,
-    "repo_updated_at": "2026-12-06T12:05:05Z"
-  },
-  "gh-bdbf3301323ad7eb": {
-    "id": "gh-bdbf3301323ad7eb",
-    "name": "GitHub: crossxx-labs/free-proxy",
-    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v1.7.7/Clash.Verge_1.7.7_x86-setup.exe",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "crossxx-labs/free-proxy",
-    "stars": 1893,
-    "forks": 86,
-    "repo_updated_at": "2026-12-06T12:05:05Z"
-  },
-  "gh-9433c3ad099bf6bb": {
-    "id": "gh-9433c3ad099bf6bb",
-    "name": "GitHub: crossxx-labs/free-proxy",
-    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.3.1/Clash.Verge_2.3.1_arm64-setup.exe",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "crossxx-labs/free-proxy",
-    "stars": 1893,
-    "forks": 86,
-    "repo_updated_at": "2026-12-06T12:05:05Z"
-  },
-  "gh-d3e32cf5e6177858": {
-    "id": "gh-d3e32cf5e6177858",
-    "name": "GitHub: crossxx-labs/free-proxy",
-    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.3.1/Clash.Verge_2.3.1_x64.dmg",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "crossxx-labs/free-proxy",
-    "stars": 1893,
-    "forks": 86,
-    "repo_updated_at": "2026-12-06T12:05:05Z"
-  },
-  "gh-e41e5164ef1a71cd": {
-    "id": "gh-e41e5164ef1a71cd",
-    "name": "GitHub: crossxx-labs/free-proxy",
-    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.3.1/Clash.Verge_2.3.1_aarch64.dmg",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "crossxx-labs/free-proxy",
-    "stars": 1893,
-    "forks": 86,
-    "repo_updated_at": "2026-12-06T12:05:05Z"
-  },
-  "gh-3c5459f935c3944a": {
-    "id": "gh-3c5459f935c3944a",
-    "name": "GitHub: crossxx-labs/free-proxy",
-    "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.0/cmfa-2.11.0-meta-universal-release.apk",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "crossxx-labs/free-proxy",
-    "stars": 1893,
-    "forks": 86,
-    "repo_updated_at": "2026-12-06T12:05:05Z"
-  },
-  "gh-5e8a6658817240f5": {
-    "id": "gh-5e8a6658817240f5",
-    "name": "GitHub: AIX-Open/Smart-Routing-Rules",
-    "url": "https://github.com/MetaCubeX/mihomo",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "AIX-Open/Smart-Routing-Rules",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-12-05T19:07:24Z"
+    "repo_updated_at": "2026-12-08T11:26:05Z"
   },
   "gh-fa438fcd0cb3aa89": {
     "id": "gh-fa438fcd0cb3aa89",
@@ -4223,6 +3375,278 @@
     "forks": 0,
     "repo_updated_at": "2026-11-14T07:07:27Z"
   },
+  "gh-5e8a6658817240f5": {
+    "id": "gh-5e8a6658817240f5",
+    "name": "GitHub: Postlog/subgen",
+    "url": "https://github.com/MetaCubeX/mihomo",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Postlog/subgen",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-08-11T20:52:27Z"
+  },
+  "gh-c8e2b82d048ffd2d": {
+    "id": "gh-c8e2b82d048ffd2d",
+    "name": "GitHub: currycan/sb-xray",
+    "url": "https://github.com/sub-store-org/Sub-Store",
+    "enabled": true,
+    "weight": 70,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "currycan/sb-xray",
+    "stars": 18,
+    "forks": 2,
+    "repo_updated_at": "2026-12-06T17:38:02Z"
+  },
+  "gh-ad9e01b249d9f245": {
+    "id": "gh-ad9e01b249d9f245",
+    "name": "GitHub: currycan/sb-xray",
+    "url": "https://github.com/sub-store-org/Sub-Store-Front-End",
+    "enabled": true,
+    "weight": 70,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "currycan/sb-xray",
+    "stars": 18,
+    "forks": 2,
+    "repo_updated_at": "2026-12-06T17:38:02Z"
+  },
+  "gh-992a6e8f2a04aa83": {
+    "id": "gh-992a6e8f2a04aa83",
+    "name": "GitHub: currycan/sb-xray",
+    "url": "https://github.com/liandu2024/clash",
+    "enabled": true,
+    "weight": 70,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "currycan/sb-xray",
+    "stars": 18,
+    "forks": 2,
+    "repo_updated_at": "2026-12-06T17:38:02Z"
+  },
+  "gh-29785da4a6ba587b": {
+    "id": "gh-29785da4a6ba587b",
+    "name": "GitHub: svinakraft-maker/FlareFeed",
+    "url": "https://github.com/SagerNet/sing-box/releases",
+    "enabled": true,
+    "weight": 84,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "svinakraft-maker/FlareFeed",
+    "stars": 36,
+    "forks": 4,
+    "repo_updated_at": "2026-12-01T17:49:38Z"
+  },
+  "gh-16e52d12a5af22ac": {
+    "id": "gh-16e52d12a5af22ac",
+    "name": "GitHub: rekt0ro/ProxyRift",
+    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light.txt",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "rekt0ro/ProxyRift",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-06T19:57:12Z"
+  },
+  "gh-956bd2f3393010c7": {
+    "id": "gh-956bd2f3393010c7",
+    "name": "GitHub: rekt0ro/ProxyRift",
+    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-base64.txt",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "rekt0ro/ProxyRift",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-06T19:57:12Z"
+  },
+  "gh-6cc1b428cdc33af2": {
+    "id": "gh-6cc1b428cdc33af2",
+    "name": "GitHub: rekt0ro/ProxyRift",
+    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-clash.yaml",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "rekt0ro/ProxyRift",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-06T19:57:12Z"
+  },
+  "gh-69bccc6c4ecf9097": {
+    "id": "gh-69bccc6c4ecf9097",
+    "name": "GitHub: rekt0ro/ProxyRift",
+    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light-singbox.json",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "rekt0ro/ProxyRift",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-06T19:57:12Z"
+  },
+  "gh-80e7387fc01231c0": {
+    "id": "gh-80e7387fc01231c0",
+    "name": "GitHub: rekt0ro/ProxyRift",
+    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all.txt",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "rekt0ro/ProxyRift",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-06T19:57:12Z"
+  },
+  "gh-18e51b1091e07f5a": {
+    "id": "gh-18e51b1091e07f5a",
+    "name": "GitHub: rekt0ro/ProxyRift",
+    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-base64.txt",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "rekt0ro/ProxyRift",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-06T19:57:12Z"
+  },
+  "gh-6e6de7745524b538": {
+    "id": "gh-6e6de7745524b538",
+    "name": "GitHub: rekt0ro/ProxyRift",
+    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-clash.yaml",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "rekt0ro/ProxyRift",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-06T19:57:12Z"
+  },
+  "gh-429a8071baa47cb5": {
+    "id": "gh-429a8071baa47cb5",
+    "name": "GitHub: rekt0ro/ProxyRift",
+    "url": "https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-singbox.json",
+    "enabled": true,
+    "weight": 58,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "rekt0ro/ProxyRift",
+    "stars": 8,
+    "forks": 0,
+    "repo_updated_at": "2026-12-06T19:57:12Z"
+  },
+  "gh-e1434da9dfd46e7b": {
+    "id": "gh-e1434da9dfd46e7b",
+    "name": "GitHub: bushilian/bushilian",
+    "url": "https://raw.githubusercontent.com/bushilian/bushilian/main/sub",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "bushilian/bushilian",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T16:08:50Z"
+  },
+  "gh-e931c7fdab49eaee": {
+    "id": "gh-e931c7fdab49eaee",
+    "name": "GitHub: bushilian/bushilian",
+    "url": "https://github.com/KaringX/clashmi/releases/latest",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "bushilian/bushilian",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-12-07T16:08:50Z"
+  },
+  "gh-b89f174ecef7cbb7": {
+    "id": "gh-b89f174ecef7cbb7",
+    "name": "GitHub: mermeroo/V2RAY-CLASH-BASE64-Subscription.Links",
+    "url": "https://github.com/mermeroo/V2RAY-and-CLASH-Subscription-Links/assets/131429982/2620a6c6-5392-49b3-9332-fbca872d2c5c",
+    "enabled": true,
+    "weight": 100,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "mermeroo/V2RAY-CLASH-BASE64-Subscription.Links",
+    "stars": 531,
+    "forks": 87,
+    "repo_updated_at": "2026-12-07T10:28:56Z"
+  },
+  "gh-59a222738b31fdd0": {
+    "id": "gh-59a222738b31fdd0",
+    "name": "GitHub: xifan001-lab/clash-sub",
+    "url": "https://raw.githubusercontent.com/xifan001-lab/clash-sub/main/clash.yaml",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "xifan001-lab/clash-sub",
+    "stars": 1,
+    "forks": 1,
+    "repo_updated_at": "2026-11-13T13:43:59Z"
+  },
   "gh-a33e397440314567": {
     "id": "gh-a33e397440314567",
     "name": "GitHub: ProblemTheCode/SylphNet-public",
@@ -4255,6 +3679,102 @@
     "forks": 0,
     "repo_updated_at": "2026-11-12T16:48:33Z"
   },
+  "gh-318b81a84a822eb7": {
+    "id": "gh-318b81a84a822eb7",
+    "name": "GitHub: skka3134/Free-servers",
+    "url": "https://github.com/Fndroid/clash_for_windows_pkg/releases",
+    "enabled": true,
+    "weight": 82,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "skka3134/Free-servers",
+    "stars": 43,
+    "forks": 2,
+    "repo_updated_at": "2026-11-25T00:59:52Z"
+  },
+  "gh-cf4208563fe005b0": {
+    "id": "gh-cf4208563fe005b0",
+    "name": "GitHub: skka3134/Free-servers",
+    "url": "https://github.com/Kr328/ClashForAndroid/releases",
+    "enabled": true,
+    "weight": 82,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "skka3134/Free-servers",
+    "stars": 43,
+    "forks": 2,
+    "repo_updated_at": "2026-11-25T00:59:52Z"
+  },
+  "gh-75158dfda40f1bf0": {
+    "id": "gh-75158dfda40f1bf0",
+    "name": "GitHub: skka3134/Free-servers",
+    "url": "https://github.com/yichengchen/clashX/releases",
+    "enabled": true,
+    "weight": 82,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "skka3134/Free-servers",
+    "stars": 43,
+    "forks": 2,
+    "repo_updated_at": "2026-11-25T00:59:52Z"
+  },
+  "gh-d624ea925b529f60": {
+    "id": "gh-d624ea925b529f60",
+    "name": "GitHub: skka3134/Free-servers",
+    "url": "https://github.com/shadowsocksrr/shadowsocksr-csharp/releases",
+    "enabled": true,
+    "weight": 82,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "skka3134/Free-servers",
+    "stars": 43,
+    "forks": 2,
+    "repo_updated_at": "2026-11-25T00:59:52Z"
+  },
+  "gh-64be22908a492b1f": {
+    "id": "gh-64be22908a492b1f",
+    "name": "GitHub: skka3134/Free-servers",
+    "url": "https://github.com/shadowsocksrr/shadowsocksr-android/releases",
+    "enabled": true,
+    "weight": 82,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "skka3134/Free-servers",
+    "stars": 43,
+    "forks": 2,
+    "repo_updated_at": "2026-11-25T00:59:52Z"
+  },
+  "gh-671476969cf8b421": {
+    "id": "gh-671476969cf8b421",
+    "name": "GitHub: skka3134/Free-servers",
+    "url": "https://github.com/qinyuhang/ShadowsocksX-NG-R/releases",
+    "enabled": true,
+    "weight": 82,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "skka3134/Free-servers",
+    "stars": 43,
+    "forks": 2,
+    "repo_updated_at": "2026-11-25T00:59:52Z"
+  },
   "gh-4898d08c13a306d0": {
     "id": "gh-4898d08c13a306d0",
     "name": "GitHub: paranoideveloper/CoreForge-Collector2",
@@ -4270,406 +3790,6 @@
     "stars": 0,
     "forks": 0,
     "repo_updated_at": "2026-11-12T14:50:08Z"
-  },
-  "gh-84d1f788e0f8f5d0": {
-    "id": "gh-84d1f788e0f8f5d0",
-    "name": "GitHub: Agumuzi/crhopper",
-    "url": "https://github.com/KaringX/clashmi/releases",
-    "enabled": true,
-    "weight": 51,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Agumuzi/crhopper",
-    "stars": 1,
-    "forks": 0,
-    "repo_updated_at": "2026-11-12T14:17:44Z"
-  },
-  "gh-47059d34bd1e1d2c": {
-    "id": "gh-47059d34bd1e1d2c",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/Aethersailor/SubConverter-Extended",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-c8e2b82d048ffd2d": {
-    "id": "gh-c8e2b82d048ffd2d",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/sub-store-org/Sub-Store",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-9e52d775ed37d864": {
-    "id": "gh-9e52d775ed37d864",
-    "name": "GitHub: Postlog/subgen",
-    "url": "https://github.com/Postlog/subgen/actions/workflows/ci.yml/badge.svg)](https://github.com/Postlog/subgen/actions/workflows/ci.yml",
-    "enabled": true,
-    "weight": 52,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Postlog/subgen",
-    "stars": 2,
-    "forks": 0,
-    "repo_updated_at": "2026-08-11T20:52:27Z"
-  },
-  "gh-9609c011b589e230": {
-    "id": "gh-9609c011b589e230",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-86793fa40c76c913": {
-    "id": "gh-86793fa40c76c913",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/wiki/%E6%95%85%E9%9A%9C%E6%8E%92%E9%99%A4",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-edb8e78e4bc0d442": {
-    "id": "gh-edb8e78e4bc0d442",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/vernesong/OpenClash/blob/dev/luci-app-openclash/root/usr/share/openclash/res/sub_ini.list",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-eb351be9d3ab877b": {
-    "id": "gh-eb351be9d3ab877b",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/new?template=02_direct_domain_submission.yml",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-7b39ae26ec5e5c69": {
-    "id": "gh-7b39ae26ec5e5c69",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/vernesong/OpenClash/issues/new/choose",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-b1d4b3fad6452d09": {
-    "id": "gh-b1d4b3fad6452d09",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/discussions",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-bc8d637c5a7074b0": {
-    "id": "gh-bc8d637c5a7074b0",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/issues/new/choose",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-6d8427b595d2e2d4": {
-    "id": "gh-6d8427b595d2e2d4",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules/graphs/contributors",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-124077698e08d82e": {
-    "id": "gh-124077698e08d82e",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/vernesong/mihomo",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-1757615b514999cd": {
-    "id": "gh-1757615b514999cd",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/Giveupmoon/OpenClash_Overwrite",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-ba4d2af832f4d972": {
-    "id": "gh-ba4d2af832f4d972",
-    "name": "GitHub: Aethersailor/Custom_OpenClash_Rules",
-    "url": "https://github.com/Aethersailor/subconverter",
-    "enabled": true,
-    "weight": 100,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "Aethersailor/Custom_OpenClash_Rules",
-    "stars": 6915,
-    "forks": 1430,
-    "repo_updated_at": "2026-12-07T00:26:31Z"
-  },
-  "gh-bb0cbe0871a13b23": {
-    "id": "gh-bb0cbe0871a13b23",
-    "name": "GitHub: sakullla/Billow",
-    "url": "https://github.com/MetaCubeX/mihomo)：代理内核",
-    "enabled": true,
-    "weight": 59,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "sakullla/Billow",
-    "stars": 9,
-    "forks": 0,
-    "repo_updated_at": "2026-12-06T19:14:19Z"
-  },
-  "gh-7f0a375baf316a55": {
-    "id": "gh-7f0a375baf316a55",
-    "name": "GitHub: TelegaVPN/telegavpn.github.io",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/happ/for-russia.json`",
-    "enabled": true,
-    "weight": 54,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "TelegaVPN/telegavpn.github.io",
-    "stars": 4,
-    "forks": 0,
-    "repo_updated_at": "2026-11-24T07:56:59Z"
-  },
-  "gh-becfdc73892afefb": {
-    "id": "gh-becfdc73892afefb",
-    "name": "GitHub: TelegaVPN/telegavpn.github.io",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/happ/ru-whitelist.json`",
-    "enabled": true,
-    "weight": 54,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "TelegaVPN/telegavpn.github.io",
-    "stars": 4,
-    "forks": 0,
-    "repo_updated_at": "2026-11-24T07:56:59Z"
-  },
-  "gh-ec4a28bef7b09dc6": {
-    "id": "gh-ec4a28bef7b09dc6",
-    "name": "GitHub: TelegaVPN/telegavpn.github.io",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/base64/for-russia.txt`",
-    "enabled": true,
-    "weight": 54,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "TelegaVPN/telegavpn.github.io",
-    "stars": 4,
-    "forks": 0,
-    "repo_updated_at": "2026-11-24T07:56:59Z"
-  },
-  "gh-453a610574e86a58": {
-    "id": "gh-453a610574e86a58",
-    "name": "GitHub: TelegaVPN/telegavpn.github.io",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/clash/for-russia.yaml`",
-    "enabled": true,
-    "weight": 54,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "TelegaVPN/telegavpn.github.io",
-    "stars": 4,
-    "forks": 0,
-    "repo_updated_at": "2026-11-24T07:56:59Z"
-  },
-  "gh-1a67a0eeea9860f9": {
-    "id": "gh-1a67a0eeea9860f9",
-    "name": "GitHub: TelegaVPN/telegavpn.github.io",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/singbox/for-russia.json`",
-    "enabled": true,
-    "weight": 54,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "TelegaVPN/telegavpn.github.io",
-    "stars": 4,
-    "forks": 0,
-    "repo_updated_at": "2026-11-24T07:56:59Z"
-  },
-  "gh-f32ffdc991eeeeda": {
-    "id": "gh-f32ffdc991eeeeda",
-    "name": "GitHub: TelegaVPN/telegavpn.github.io",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/happ/all.json`",
-    "enabled": true,
-    "weight": 54,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "TelegaVPN/telegavpn.github.io",
-    "stars": 4,
-    "forks": 0,
-    "repo_updated_at": "2026-11-24T07:56:59Z"
-  },
-  "gh-850aa50bf89002b4": {
-    "id": "gh-850aa50bf89002b4",
-    "name": "GitHub: TelegaVPN/telegavpn.github.io",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/base64/all.txt`",
-    "enabled": true,
-    "weight": 54,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "TelegaVPN/telegavpn.github.io",
-    "stars": 4,
-    "forks": 0,
-    "repo_updated_at": "2026-11-24T07:56:59Z"
-  },
-  "gh-2f4b9adde963f4db": {
-    "id": "gh-2f4b9adde963f4db",
-    "name": "GitHub: TelegaVPN/telegavpn.github.io",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/clash/all.yaml`",
-    "enabled": true,
-    "weight": 54,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "TelegaVPN/telegavpn.github.io",
-    "stars": 4,
-    "forks": 0,
-    "repo_updated_at": "2026-11-24T07:56:59Z"
-  },
-  "gh-70d23602942df1a2": {
-    "id": "gh-70d23602942df1a2",
-    "name": "GitHub: TelegaVPN/telegavpn.github.io",
-    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/singbox/all.json`",
-    "enabled": true,
-    "weight": 54,
-    "format": "auto",
-    "tags": [
-      "discovered",
-      "github"
-    ],
-    "repo": "TelegaVPN/telegavpn.github.io",
-    "stars": 4,
-    "forks": 0,
-    "repo_updated_at": "2026-11-24T07:56:59Z"
   },
   "gh-e5c9f47d4fd2a672": {
     "id": "gh-e5c9f47d4fd2a672",
@@ -4862,6 +3982,470 @@
     "stars": 1,
     "forks": 0,
     "repo_updated_at": "2026-12-05T19:07:24Z"
+  },
+  "gh-1e022a3db8fb5d65": {
+    "id": "gh-1e022a3db8fb5d65",
+    "name": "GitHub: yakasuka/yggdrasil",
+    "url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+    "enabled": true,
+    "weight": 53,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "yakasuka/yggdrasil",
+    "stars": 2,
+    "forks": 1,
+    "repo_updated_at": "2026-11-27T17:35:53Z"
+  },
+  "gh-89c485598a42d3b1": {
+    "id": "gh-89c485598a42d3b1",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/all](https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/all",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-82d5afacdf82cffb": {
+    "id": "gh-82d5afacdf82cffb",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/vless](https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/vless",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-4e8afc6345809373": {
+    "id": "gh-4e8afc6345809373",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/vmess](https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/vmess",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-7a8f90dfb20e12b6": {
+    "id": "gh-7a8f90dfb20e12b6",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/trojan](https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/trojan",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-e88dcda23e9b5389": {
+    "id": "gh-e88dcda23e9b5389",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/shadowsocks](https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/shadowsocks",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-fd15dcf4c76dfe6b": {
+    "id": "gh-fd15dcf4c76dfe6b",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/hysteria2](https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/hysteria2",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-9b3a19287e78c19c": {
+    "id": "gh-9b3a19287e78c19c",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/tuic](https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/tuic",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-f269ea2837c4f6eb": {
+    "id": "gh-f269ea2837c4f6eb",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/socks](https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/socks",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-ced98f680a1ab01a": {
+    "id": "gh-ced98f680a1ab01a",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/http](https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/iran-priority/http",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-903749b90772414c": {
+    "id": "gh-903749b90772414c",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/candidates/vless",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-757f017eedc1f7a6": {
+    "id": "gh-757f017eedc1f7a6",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/candidates/vmess",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-b7a49abcfe0bef58": {
+    "id": "gh-b7a49abcfe0bef58",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/candidates/trojan",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-9cc03f0bb471bc50": {
+    "id": "gh-9cc03f0bb471bc50",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/candidates/shadowsocks",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-0f3e87c30c3e3f54": {
+    "id": "gh-0f3e87c30c3e3f54",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/candidates/hysteria2",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-570b394c0d5ec721": {
+    "id": "gh-570b394c0d5ec721",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/candidates/tuic",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-9ab6a726dd380f69": {
+    "id": "gh-9ab6a726dd380f69",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/candidates/socks",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-60f8f68380dd8513": {
+    "id": "gh-60f8f68380dd8513",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/candidates/http",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-53d97235ed6b3325": {
+    "id": "gh-53d97235ed6b3325",
+    "name": "GitHub: nimazolfaghari66-sketch/iran-vpn-radar",
+    "url": "https://raw.githubusercontent.com/nimazolfaghari66-sketch/iran-vpn-radar/main/subscriptions/candidates/all",
+    "enabled": true,
+    "weight": 51,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "nimazolfaghari66-sketch/iran-vpn-radar",
+    "stars": 1,
+    "forks": 0,
+    "repo_updated_at": "2026-11-12T15:34:34Z"
+  },
+  "gh-7f0a375baf316a55": {
+    "id": "gh-7f0a375baf316a55",
+    "name": "GitHub: TelegaVPN/telegavpn.github.io",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/happ/for-russia.json`",
+    "enabled": true,
+    "weight": 54,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "TelegaVPN/telegavpn.github.io",
+    "stars": 4,
+    "forks": 0,
+    "repo_updated_at": "2026-11-24T07:56:59Z"
+  },
+  "gh-becfdc73892afefb": {
+    "id": "gh-becfdc73892afefb",
+    "name": "GitHub: TelegaVPN/telegavpn.github.io",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/happ/ru-whitelist.json`",
+    "enabled": true,
+    "weight": 54,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "TelegaVPN/telegavpn.github.io",
+    "stars": 4,
+    "forks": 0,
+    "repo_updated_at": "2026-11-24T07:56:59Z"
+  },
+  "gh-ec4a28bef7b09dc6": {
+    "id": "gh-ec4a28bef7b09dc6",
+    "name": "GitHub: TelegaVPN/telegavpn.github.io",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/base64/for-russia.txt`",
+    "enabled": true,
+    "weight": 54,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "TelegaVPN/telegavpn.github.io",
+    "stars": 4,
+    "forks": 0,
+    "repo_updated_at": "2026-11-24T07:56:59Z"
+  },
+  "gh-453a610574e86a58": {
+    "id": "gh-453a610574e86a58",
+    "name": "GitHub: TelegaVPN/telegavpn.github.io",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/clash/for-russia.yaml`",
+    "enabled": true,
+    "weight": 54,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "TelegaVPN/telegavpn.github.io",
+    "stars": 4,
+    "forks": 0,
+    "repo_updated_at": "2026-11-24T07:56:59Z"
+  },
+  "gh-1a67a0eeea9860f9": {
+    "id": "gh-1a67a0eeea9860f9",
+    "name": "GitHub: TelegaVPN/telegavpn.github.io",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/singbox/for-russia.json`",
+    "enabled": true,
+    "weight": 54,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "TelegaVPN/telegavpn.github.io",
+    "stars": 4,
+    "forks": 0,
+    "repo_updated_at": "2026-11-24T07:56:59Z"
+  },
+  "gh-f32ffdc991eeeeda": {
+    "id": "gh-f32ffdc991eeeeda",
+    "name": "GitHub: TelegaVPN/telegavpn.github.io",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/happ/all.json`",
+    "enabled": true,
+    "weight": 54,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "TelegaVPN/telegavpn.github.io",
+    "stars": 4,
+    "forks": 0,
+    "repo_updated_at": "2026-11-24T07:56:59Z"
+  },
+  "gh-850aa50bf89002b4": {
+    "id": "gh-850aa50bf89002b4",
+    "name": "GitHub: TelegaVPN/telegavpn.github.io",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/base64/all.txt`",
+    "enabled": true,
+    "weight": 54,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "TelegaVPN/telegavpn.github.io",
+    "stars": 4,
+    "forks": 0,
+    "repo_updated_at": "2026-11-24T07:56:59Z"
+  },
+  "gh-2f4b9adde963f4db": {
+    "id": "gh-2f4b9adde963f4db",
+    "name": "GitHub: TelegaVPN/telegavpn.github.io",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/clash/all.yaml`",
+    "enabled": true,
+    "weight": 54,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "TelegaVPN/telegavpn.github.io",
+    "stars": 4,
+    "forks": 0,
+    "repo_updated_at": "2026-11-24T07:56:59Z"
+  },
+  "gh-70d23602942df1a2": {
+    "id": "gh-70d23602942df1a2",
+    "name": "GitHub: TelegaVPN/telegavpn.github.io",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/singbox/all.json`",
+    "enabled": true,
+    "weight": 54,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "TelegaVPN/telegavpn.github.io",
+    "stars": 4,
+    "forks": 0,
+    "repo_updated_at": "2026-11-24T07:56:59Z"
+  },
+  "gh-9e52d775ed37d864": {
+    "id": "gh-9e52d775ed37d864",
+    "name": "GitHub: Postlog/subgen",
+    "url": "https://github.com/Postlog/subgen/actions/workflows/ci.yml/badge.svg)](https://github.com/Postlog/subgen/actions/workflows/ci.yml",
+    "enabled": true,
+    "weight": 52,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "Postlog/subgen",
+    "stars": 2,
+    "forks": 0,
+    "repo_updated_at": "2026-08-11T20:52:27Z"
   },
   "gh-bce2c8a61761b956": {
     "id": "gh-bce2c8a61761b956",
@@ -9118,5 +8702,21 @@
     "stars": 1,
     "forks": 0,
     "repo_updated_at": "2026-11-13T18:52:19Z"
+  },
+  "gh-8ce183d5915397c8": {
+    "id": "gh-8ce183d5915397c8",
+    "name": "GitHub: mwaeckerlin/litellm",
+    "url": "https://github.com/eduardopessin/litellm-mysubs",
+    "enabled": true,
+    "weight": 50,
+    "format": "auto",
+    "tags": [
+      "discovered",
+      "github"
+    ],
+    "repo": "mwaeckerlin/litellm",
+    "stars": 0,
+    "forks": 0,
+    "repo_updated_at": "2026-12-03T11:42:55Z"
   }
 }
